@@ -41,6 +41,6 @@
 ---
 
 ### 📫 Connect With Me
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kullaniciadin)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@krdlnakgl702670)
 [![Instagram](https://img.shields.io/badge/Instagram-@kardelen.py-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kardelen.py)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kardelen-akg%C3%BCl-204ba2342/)
